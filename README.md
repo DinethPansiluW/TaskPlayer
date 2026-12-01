@@ -1,4 +1,4 @@
-# 🎵 TaskPlayer (`v4.1.1`)
+# 🎵 TaskPlayer 
 
 **Windows Taskbar Music & Video Center** — a desktop media player for Windows that docks directly onto the taskbar with a compact mini-player, flyout library view, full dashboard, built-in audio trimmer, 10-band equalizer, and volume booster.
 
@@ -55,7 +55,7 @@
 ## 📦 Installation & Releases
 
 1. Go to the **Releases** section on this repository.
-2. Download and run the Windows installer for **TaskPlayer `v4.1.1`**.
+2. Download and run the Windows installer for **TaskPlayer**.
 3. Open **TaskPlayer Dashboard** → **Music Folders** to add your music/media folders and start listening.
 
 ---
