@@ -1,65 +1,108 @@
-# 🎵 TaskPlayer 
-
-**Windows Taskbar Music & Video Center** — a desktop media player for Windows that docks directly onto the taskbar with a compact mini-player, flyout library view, full dashboard, built-in audio trimmer, 10-band equalizer, and volume booster.
-
----
-
-## 📸 Screenshots
-
-| Taskbar Flyout & Mini Player | Dashboard & Queue |
-| :---: | :---: |
-| ![Taskbar Flyout & Mini Player](./screenshots/1.png) | ![Dashboard & Queue](./screenshots/2.png) |
-
-| Edit & Trim Track | Media Folders & Library |
-| :---: | :---: |
-| ![Edit & Trim Track](./screenshots/3.png) | ![Media Folders & Library](./screenshots/4.png) |
-
-| 10-Band Equalizer & Volume Booster | Global Keyboard Shortcuts |
-| :---: | :---: |
-| ![10-Band Equalizer & Volume Booster](./screenshots/5.png) | ![Global Keyboard Shortcuts](./screenshots/6.png) |
-
-| Startup & Playback Settings | Taskbar Dock, Theme & Backup |
-| :---: | :---: |
-| ![Startup & Playback Settings](./screenshots/7.png) | ![Taskbar Dock, Theme & Backup](./screenshots/8.png) |
+<div align="center">
+  <img src="images/icon.png" alt="TaskPlayer Icon" width="96" />
+  <h1>TaskPlayer</h1>
+  <p>A lightweight Windows taskbar music and video player with a fast flyout, Volume Mixer, equalizer, and floating OSD bar.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10/11 64-bit" />
+    <img src="https://img.shields.io/badge/Installer-Windows%20Setup-ec4899?style=flat-square" alt="Windows Setup" />
+  </p>
+  <p>
+    <a href="https://github.com/DinethPansiluW/TaskPlayer/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD%20LATEST%20VERSION-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Download the latest version" height="56" /></a>
+  </p>
+</div>
 
 ---
 
-## ✨ Key Features
+## Overview
 
-### 🖥️ Windows Taskbar Dock & Flyout
-* **Taskbar Player Dock:** Compact taskbar playback bar with track cover, play/pause, previous/next controls, repeat & shuffle toggles (configurable), and an optional floating song name popup above the taskbar.
-* **Flexible Taskbar Positioning:** Dock to **Right (Tray Side)**, **Left (Start Button)**, or **Center**, and fine-tune horizontal alignment with the **Player Position Offset Line** slider (`-250px` to `+250px`).
-* **Library Flyout:** Search across all loaded songs (`Search All Songs...`), sort (`A - Z`), filter playlists, and toggle favorites quickly.
-
-### 🎚️ Equalizer & Volume Booster
-* **10-Band Graphic Equalizer (`32 Hz` – `16 kHz`):** Live frequency response curve with presets (**Flat**, **Bass Boost**, **Pop**, **Rock**, **Vocal**, **Electronic**, **Classical**, **Deep & Clear**) plus **Custom** band tuning and double-click snap to `0 dB`.
-* **Volume Booster (Up to 300%):** Boost quiet tracks (`100% Normal`, `125%`, `150%`, `200%`, `250%`, `300% Max`) with **Soft Limiter** anti-clipping protection.
-
-### ✂️ Edit & Trim Track
-* **Waveform Timeline & Fine Controls:** Drag handles or click the waveform timeline to set **Start Time** and **End Time**, adjust with **Use Playhead** or `-1s` / `-0.1s` / `+0.1s` / `+1s` step buttons, preview with **Loop** or **Reset**, and see exact **Trimmed Length**.
-* **Save Options:** Save as a new file in the folder with a custom file name or replace the original file.
-
-### 📁 Media Folders, Video-as-Audio & Library
-* **Folder Scanning & Subfolders:** Add music folders, rescan anytime, and scan nested subfolders automatically (**Sub Folders Scan**).
-* **Play Videos as Audio:** Stream audio directly from **MP4**, **MKV**, and **WEBM** files without opening video frames.
-* **Favorites & Removed Tracks:** Mark favorite tracks (`♡` / heart) and manage tracks hidden/removed from playlists with restore support.
-
-### ⌨️ Global Shortcuts, Startup, Themes & Backup
-* **Global Keyboard Shortcuts:** Control playback from anywhere (even during full-screen apps/games), customize key combinations, disable individual shortcuts, or reset to defaults (e.g., `Shift + Space` for Play/Pause, `Alt + →` / `Alt + ←` for Next/Previous Track, `Alt + S` for Shuffle, `Alt + R` for Repeat Mode, `Alt + F` for Add to Favorite).
-* **Startup Behavior:** Option to **Start with Windows** minimized in the taskbar and choose startup queue behavior (**Last played song** from `0:00` or **First song in library**).
-* **Theme Accent Color:** Customize highlights, buttons, badges, and progress bars across the app (including `#EC4899` and preset swatches).
-* **Backup & Import Settings:** Export and import preferences, equalizer settings, shortcuts, and folders, with optional toggles to include **Favorites** and **Removed from Playlist** items.
+TaskPlayer keeps your music and videos one click away right on the Windows taskbar. Click the tiny docked thumbnail to open the fast playlist flyout, switch to the built-in Volume Mixer, or manage folders, audio tuning, and shortcuts from the Dashboard. It also gives you instant floating Brightness and Volume indicator bars with custom colors, positions, and sizes.
 
 ---
 
-## 📦 Installation & Releases
+## Screenshots
 
-1. Go to the **Releases** section on this repository.
-2. Download and run the Windows installer for **TaskPlayer**.
-3. Open **TaskPlayer Dashboard** → **Music Folders** to add your music/media folders and start listening.
+<div align="center">
+  <table>
+    <tr>
+      <th align="center">Now Playing Dashboard</th>
+      <th align="center">Now Playing Flyout</th>
+      <th align="center">Audio Mixer & Equalizer</th>
+    </tr>
+    <tr>
+      <td align="center"><img src="images/main-screen.png" width="270" alt="Now Playing Dashboard" /></td>
+      <td align="center"><img src="images/now-playing-flyout.png" width="270" alt="Now Playing Flyout" /></td>
+      <td align="center"><img src="images/audio-mixer-equalizer.png" width="270" alt="Audio Mixer and Equalizer" /></td>
+    </tr>
+    <tr>
+      <td align="center">Manage playback, favorites, and your music library</td>
+      <td align="center">Fast taskbar popup with search and quick Mixer icon</td>
+      <td align="center">Per-app Volume Mixer and 10-band equalizer presets</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <th align="center">Position & Theme</th>
+      <th align="center">Settings & Shortcuts</th>
+    </tr>
+    <tr>
+      <td align="center"><img src="images/position-and-theme.png" width="270" alt="Position and Theme" /></td>
+      <td align="center"><img src="images/settings-shortcuts.png" width="270" alt="Settings and Shortcuts" /></td>
+    </tr>
+    <tr>
+      <td align="center">Docking, hide toggles, accent color, and OSD customization</td>
+      <td align="center">Custom keyboard shortcuts, startup options, and backups</td>
+    </tr>
+  </table>
+</div>
 
 ---
 
-## 📄 License
+## Features
 
-This project is licensed under the **MIT License** — see the `LICENSE` file for details.
+- **Taskbar Docked Player** — Dock on the left, center, or right of the Windows taskbar, hide the player when you want, or hide the floating song name shown above the bar.
+- **Fast Playlist Flyout & Search** — Click the taskbar thumbnail to browse, search as you type, sort tracks, favorite songs, or open any file in File Explorer.
+- **Volume Mixer & 10-Band Equalizer** — Control your master output and individual app volumes directly from the flyout Mixer icon or Dashboard Audio tab, paired with an enabled-by-default 10-band equalizer and volume booster.
+- **Instant Brightness & Volume OSD** — Customize the floating indicator bar's colors, presets, Top/Bottom/Left/Right screen position, length, and thickness with zero adjustment lag.
+- **Built-in Track Trimmer & Library Tools** — Scan folders recursively, play videos as audio, rename tracks inline, trim songs, recover removed tracks, and back up or restore all settings in one file.
+- **Customizable Keyboard Shortcuts** — Control playback, volume, shuffle, repeat, favorites, and screen brightness from anywhere, with every hotkey editable or toggleable in Settings.
+- **Clean Windows Installer** — Per-user install with no administrator rights required, Desktop and Start Menu shortcuts, and a smart install folder: installs straight into an empty folder, creates its own app folder if the chosen folder already has other files, and if an older version is found in the chosen folder it removes the old version completely and installs the new one, keeping your settings.
+
+---
+
+## Keyboard Shortcuts
+
+| Action | Default Shortcut |
+| --- | --- |
+| Play / Pause | `Ctrl + Space` |
+| Previous Track | `Alt + Left` |
+| Next Track | `Alt + Right` |
+| Volume Up | `Alt + Up` |
+| Volume Down | `Alt + Down` |
+| Shuffle | `Alt + S` |
+| Repeat | `Alt + R` |
+| Favorite | `Alt + F` |
+| Brightness Up | `Alt + Q` |
+| Brightness Down | `Alt + A` |
+
+---
+
+## Download & Installation
+
+- **Latest Release:** [https://github.com/DinethPansiluW/TaskPlayer/releases/latest](https://github.com/DinethPansiluW/TaskPlayer/releases/latest)
+- **Windows Installer (`.exe`):** Download and run the setup file from the latest release page.
+  - If an older version is found in the folder you choose, the installer removes the old version's files and installs the new version there, keeping your settings. For a new install, it installs directly into an empty folder. If your chosen folder already contains other files, it automatically creates a new app folder inside it, so your own files are never touched.
+- **System Requirements:** Windows 10 or Windows 11 (64-bit).
+
+---
+
+## Developer
+
+**Dineth Pansilu Wickramasinghe** (`@DinethPansiluW`)
+
+- GitHub: [https://github.com/DinethPansiluW](https://github.com/DinethPansiluW)
+- LinkedIn: [https://www.linkedin.com/in/dinethpansiluw](https://www.linkedin.com/in/dinethpansiluw)
+- Telegram: [https://t.me/DinethPansiluW](https://t.me/DinethPansiluW)
+- Instagram: [https://instagram.com/DinethPansiluW](https://instagram.com/DinethPansiluW)
+- Facebook: [https://facebook.com/DinethPansiluW](https://facebook.com/DinethPansiluW)
+- WhatsApp: [https://wa.me/DinethPansiluW](https://wa.me/DinethPansiluW)
