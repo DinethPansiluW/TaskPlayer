@@ -15,7 +15,7 @@
 
 ## Overview
 
-TaskPlayer keeps your music and videos one click away right on the Windows taskbar. Click the tiny docked thumbnail to open the fast playlist flyout, switch to the built-in Volume Mixer, or manage folders, audio tuning, and shortcuts from the Dashboard. It also gives you instant floating Brightness and Volume indicator bars with custom colors, positions, and sizes.
+TaskPlayer (**v7.2.1**) keeps your music and videos one click away right on the Windows taskbar. Click the tiny docked thumbnail to open the fast playlist flyout, switch to the built-in Volume Mixer, or manage folders, audio tuning, graphics smoothness, and shortcuts from the Dashboard. It also gives you instant floating Brightness and Volume indicator bars with custom colors, positions, and sizes, plus zero-delay native scrolling across every screen.
 
 ---
 
@@ -63,6 +63,8 @@ TaskPlayer keeps your music and videos one click away right on the Windows taskb
 - **Taskbar Docked Player** — Dock on the left, center, or right of the Windows taskbar, hide the player when you want, or hide the floating song name shown above the bar.
 - **Fast Playlist Flyout & Search** — Click the taskbar thumbnail to browse, search as you type, sort tracks, favorite songs, or open any file in File Explorer.
 - **Volume Mixer & 10-Band Equalizer** — Control your master output and individual app volumes directly from the flyout Mixer icon or Dashboard Audio tab, paired with an enabled-by-default 10-band equalizer and volume booster.
+- **System Volume / Player Only Toggle** — Choose whether player sliders, taskbar scroll wheel, and shortcuts change your Windows master volume (default) or only TaskPlayer's output.
+- **Graphics & Smoothness Modes** — Switch between **Low**, **Normal (Default)**, and **High** graphics quality with optional GPU hardware acceleration and zero-delay native scrolling across every tab.
 - **Instant Brightness & Volume OSD** — Customize the floating indicator bar's colors, presets, Top/Bottom/Left/Right screen position, length, and thickness with zero adjustment lag.
 - **Built-in Track Trimmer & Library Tools** — Scan folders recursively, play videos as audio, rename tracks inline, trim songs, recover removed tracks, and back up or restore all settings in one file.
 - **Customizable Keyboard Shortcuts** — Control playback, volume, shuffle, repeat, favorites, and screen brightness from anywhere, with every hotkey editable or toggleable in Settings.
